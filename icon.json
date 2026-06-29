@@ -1,0 +1,10 @@
+{
+  "domain": "eon_vb",
+  "name": "E.ON Virtual Battery",
+  "version": "1.0.0",
+  "documentation": "https://github.com/Antrac1t/HomeAssistant-EGDdistribuce",
+  "issue_tracker": "https://github.com/Antrac1t/HomeAssistant-EGDdistribuce/issues",
+  "codeowners": [
+    "@Antrac1t"
+  ]
+}

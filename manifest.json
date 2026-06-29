@@ -1,0 +1,10 @@
+{
+  "domain": "eon_vb",
+  "name": "E.ON Virtual Battery",
+  "codeowners": ["@zarnoxio"],
+  "config_flow": true,
+  "dependencies": [],
+  "iot_class": "cloud_polling",
+  "requirements": ["pandas", "requests", "holidays", "pytz"],
+  "version": "1.0.1"
+}

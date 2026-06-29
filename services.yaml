@@ -1,0 +1,4 @@
+import_historical_data:
+  name: Import Historical Data
+  description: Spustí manuálny import historických dát pre štatistiky. Táto služba sa používa na manuálne vyplnenie dát po pridaní integrácie alebo na opravu chýbajúcich dát.
+  fields: {}
